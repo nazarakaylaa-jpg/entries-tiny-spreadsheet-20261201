@@ -67,7 +67,7 @@ case'b':return bn(n[1],ev(n[2]),ev(n[3]))}}
 function bn(o,a,b){if(o=='&')return t2(a)+t2(b);
 if(o[0]>'/'&&o!='^'){let x=od(a,b);return o=='='?x==0:o=='<>'?x!=0:o=='<'?x<0:o=='>'?x>0:o=='<='?x<=0:x>=0}
 let x=n2(a),y=n2(b);
-return o=='+'?N(x+y):o=='-'?N(x-y):o=='*'?N(x*y):o=='/'?y==0?e5:N(x/y):x==0?y==0?e3:y<0?e5:0:(p=>Number.isNaN(p)?e3:N(p))(x**y)}
+return o=='+'?N(x+y):o=='-'?N(x-y):o=='*'?N(x*y):o=='/'?y==0?e5:N(x/y):x==0?y==0?e3:y<0?e5:0:N(x**y)}
 const fm=v=>K(v)?v.e:typeof v=='boolean'?v?'TRUE':'FALSE':typeof v=='string'?JSON.stringify(v):''+v;
 return F.map(x=>x.g+'\t'+fm(V(x.c,x.r))+'\n').join('')}
 for(let id of f.readdirSync(I)){let o=O+'/'+id;f.mkdirSync(o,{recursive:true});f.writeFileSync(o+'/values.txt',S(f.readFileSync(I+'/'+id+'/workbook.txt','utf8')))}
